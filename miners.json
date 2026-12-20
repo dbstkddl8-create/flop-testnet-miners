@@ -3980,6 +3980,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "uzoopapa-6",
+      "operator": "dbstkddl8-create",
+      "miner": "5F6de5qN1U6Gfi5qZMgKGrbNfMfkfAwyx7D2xa9gQvsVczXP",
+      "endpoint": "https://miner6.uzoopapa.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 0.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "charlieflop-01",
       "operator": "CharlieFlop",
       "miner": "5Eh12ftRvn7n1EPu8Q9EZ1Se8CTW5spboJTRrjxpdMuMuSUT",
